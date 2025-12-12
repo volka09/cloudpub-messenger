@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Друзья</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="/style.css" rel="stylesheet" />
+  <script type="module" src="/scripts/friends.js"></script>
+</head>
+<body>
+  <header class="container">
+    <h1>Друзья</h1>
+    <nav class="nav">
+      <a href="/index.html">Главная</a>
+      <a href="/pages/chat.html">Чат</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="row">
+        <input id="friendUsername" placeholder="Логин друга" />
+        <button id="addFriendBtn" class="primary">Добавить</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Список друзей</h3>
+      <div id="friendsList" class="list"></div>
+    </section>
+  </main>
+</body>
+</html>

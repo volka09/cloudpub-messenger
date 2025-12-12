@@ -1,0 +1,94 @@
+:root {
+  --bg: #0f172a;
+  --fg: #e5e7eb;
+  --muted: #94a3b8;
+  --primary: #60a5fa;
+  --card: #111827;
+  --border: #1f2937;
+  --danger: #ef4444;
+  --success: #22c55e;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif;
+}
+
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+header { border-bottom: 1px solid var(--border); }
+footer { border-top: 1px solid var(--border); margin-top: 24px; }
+
+.nav { display: flex; gap: 12px; flex-wrap: wrap; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+input, button, select, textarea {
+  background: #0b1220;
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+input, select, textarea { width: 100%; }
+
+button {
+  cursor: pointer;
+  background: #1e293b;
+}
+button.primary { background: #1d4ed8; border-color: #1d4ed8; }
+button.primary:hover { background: #2563eb; }
+button.danger { background: var(--danger); border-color: var(--danger); }
+button.success { background: var(--success); border-color: var(--success); }
+
+.form-grid { display: grid; gap: 12px; }
+.row { display: flex; gap: 12px; }
+
+.list { display: grid; gap: 8px; }
+.list-item {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#messages {
+  height: 320px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  background: #0b1220;
+}
+.msg { margin-bottom: 8px; }
+.msg.me { color: var(--success); }
+.msg.other { color: var(--primary); }
+.msg.sys { color: var(--muted); font-style: italic; }
+
+video {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: black;
+}

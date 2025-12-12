@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Регистрация</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="/style.css" rel="stylesheet" />
+  <script type="module" src="/scripts/register.js"></script>
+</head>
+<body>
+  <header class="container">
+    <h1>Регистрация</h1>
+    <nav class="nav">
+      <a href="/index.html">Главная</a>
+      <a href="/pages/login.html">Вход</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <form id="registerForm" class="form-grid">
+        <input id="username" placeholder="Логин" required />
+        <input id="display_name" placeholder="Отображаемое имя" required />
+        <input id="password" type="password" placeholder="Пароль" required />
+        <button class="primary" type="submit">Зарегистрироваться</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

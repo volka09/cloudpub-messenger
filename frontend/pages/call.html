@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Видеозвонок / Голосовой чат</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="/style.css" rel="stylesheet" />
+  <script type="module" src="/scripts/call.js"></script>
+</head>
+<body>
+  <header class="container">
+    <h1>Звонки (WebRTC)</h1>
+    <nav class="nav">
+      <a href="/index.html">Главная</a>
+      <a href="/pages/chat.html">Чат</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="row">
+        <input id="roomId" placeholder="ID комнаты (например: room1)" />
+        <select id="callMode">
+          <option value="video">Видео</option>
+          <option value="audio">Голос</option>
+        </select>
+        <button id="startCall" class="primary">Начать звонок</button>
+        <button id="joinCall" class="success">Присоединиться</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <div style="flex:1;">
+          <h3>Локальное</h3>
+          <video id="local" autoplay muted playsinline></video>
+        </div>
+        <div style="flex:1;">
+          <h3>Удалённое</h3>
+          <video id="remote" autoplay playsinline></video>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
